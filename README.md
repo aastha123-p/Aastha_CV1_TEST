@@ -172,13 +172,11 @@ Annotated images (**Green = Ground Truth**, **Red = Prediction**) are saved in `
 
 ## 7. Inference CSV Output
 
-`test_images/` was not present in the workspace, so [inference.py](inference.py) was run on `Dataset/images/test` as a verified dry run:
-- **Images processed:** 77 (11 with 0 detections)
-- **Detections saved:** 268
-- **CSV:** [predictions_test.csv](predictions_test.csv) (`image_name, class_id, class_name, confidence, x1, y1, x2, y2`)
-- **Visualizations:** `inference_vis/`
+Standalone OOP inference script: [src/inference.py](src/inference.py) (`image_name, class, confidence, x_min, y_min, x_max, y_max`).
 
-When you place unseen images in `test_images/`, run the inference command from Section 1.
+- **Test split dry run (`Dataset/images/test`):** 77 images (11 with 0 detections), **268 detections** → [results/inference/predictions_test.csv](results/inference/predictions_test.csv)
+- **External unseen images (`new_test imgs/test_imgs/`):** 42 images (0 unreadable, 0 empty), **296 detections** → [results/inference/predictions_new_test.csv](results/inference/predictions_new_test.csv)
+- **Visualizations:** `results/inference/visualizations/`
 
 ---
 
@@ -189,15 +187,26 @@ When you place unseen images in `test_images/`, run the inference command from S
 3. **`no_hardhat` compliance decisions** — only **1 image (3 instances)** in the test split (`mAP50-95: 0.0923`); statistically unreliable for safety alerts.
 4. **Generic `machinery` class** — overlaps visually with `truck`, `excavator`, and `crane`, leading to inconsistent labels and low recall (`0.278`).
 5. **Non-photo domain shift** — charts, infographics, or synthetic diagrams (`site_image_290.jpg`).
-6. **Raw metrics understate PPE performance** due to unlabeled workers/PPE in the test set (`site_image_154.jpg`, `site_image_094.jpg`, `site_image_283.jpg`).
+6. **Raw metrics understate PPE performance** due to unlabeled workers/PPE in the test set (`site_image_154.jpg`, `site_image_094.jpg`, `site_image_283.jpg` — excluding them diagnostically raises Precision from `0.6007` to **`0.7281`** and F1 from `0.5561` to **`0.6031`**; see [results/error_analysis/clean_diagnostic.json](results/error_analysis/clean_diagnostic.json)).
 
 ---
 
-## 9. Remaining / Not Done Yet
+## 9. Current Project Status
 
-- **Controlled improvement experiment** (one variable changed based on error analysis, e.g. higher `imgsz` or targeted augmentation/epochs) — not run yet.
-- **Unseen `test_images/` folder** — not present in the workspace.
-- **ONNX export / Streamlit demo** (stretch) — not done.
+### Completed & Verified
+- **Dataset split & verification:** [src/split_dataset.py](src/split_dataset.py), [src/dataset_analysis.py](src/dataset_analysis.py) (`results/dataset_summary.json` + 20 GT visualizations in `results/gt_samples/`).
+- **Baseline model (`yolov8n.pt`, 25 epochs, `imgsz=640`, CPU):** `models/baseline/best.pt` — test `mAP@50: 0.5231`, `mAP@50-95: 0.2454`, `P: 0.5108`, `R: 0.5352`.
+- **Per-class test evaluation & confusion matrix:** `results/metrics/test_metrics.csv`, `results/confusion_matrix/`.
+- **Error analysis (10 worst predictions) & diagnostic check:** `results/error_analysis/worst_10_report.json`, `results/annotated_failures/` (3 clearly wrong/missing GT images = 47 fake FPs, plus 3 partial/questionable GT images), and `results/error_analysis/clean_diagnostic.json`.
+- **Controlled improvement experiment (`imgsz: 640 → 800`):** `models/improved/best.pt` — test `mAP@50: 0.4495` (`-0.0736`), `mAP@50-95: 0.2276` (`-0.0178`), `P: 0.5446` (`+0.0338`), `R: 0.4547` (`-0.0805`). Baseline (`imgsz=640`) retained as final model.
+- **Inference CSV outputs:** `results/inference/predictions_test.csv` (77 images, 268 detections) and `results/inference/predictions_new_test.csv` (42 images, 296 detections).
+- **ONNX export & CPU latency benchmark (Stretch):** `models/baseline/best.onnx` — **`2.66×` faster** than PyTorch on CPU (`180.87 ms` vs `480.79 ms` avg; `5.53` vs `2.08` FPS) → [results/metrics/onnx_latency_benchmark.json](results/metrics/onnx_latency_benchmark.json).
+- **Streamlit web app (Stretch):** [src/app.py](src/app.py) (`.\venv\Scripts\streamlit.exe run src\app.py`).
+- **Industry-friendly structure:** Centralized [src/config.py](src/config.py), [src/logger.py](src/logger.py), [src/utils.py](src/utils.py), [requirements-extras.txt](requirements-extras.txt), [RUN_GUIDE.md](RUN_GUIDE.md), and unit tests ([tests/test_utils.py](tests/test_utils.py) — 6/6 passed).
+- **Full 14-section report:** [reports/final_results.md](reports/final_results.md).
 
+### In Progress / Notes
+- **Higher-capacity run (`src/train_yolov8s.py`):** `yolov8s.pt` (50 epochs, `imgsz=640`, CPU) is currently training locally; test metrics will be added once finished.
+- **Clean-clone note:** Update `path:` inside `Dataset/data.yaml` to match your local clone path.
 
-# Aastha_CV1_TEST
+*Note on AI assistance:* Scripts, evaluation tables, error analysis, and documentation were drafted with AI assistant support and verified against actual training/evaluation outputs.
