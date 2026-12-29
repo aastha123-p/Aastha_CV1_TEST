@@ -31,8 +31,8 @@ pip install -r requirements.txt
 # 4. Evaluate on the test split (overall + per-class metrics + confusion matrix)
 .\venv\Scripts\python.exe src\evaluate.py --weights models\baseline\best.pt --split test --name baseline_test_eval
 
-# 5. Run inference on a folder of unseen images and export CSV
-.\venv\Scripts\python.exe src\inference.py --weights models\baseline\best.pt --source test_images --out results\inference\predictions.csv --save-vis
+# 5. Run inference on unseen images and export CSV
+.\venv\Scripts\python.exe src\inference.py --weights models\baseline\best.pt --source "new_test imgs\test_imgs" --out results\inference\predictions_new_test.csv --save-vis
 
 # 6. Generate confusion matrix counts & annotated 10 worst failure cases
 .\venv\Scripts\python.exe src\error_analysis.py
@@ -45,22 +45,33 @@ pip install -r requirements.txt
 ```text
 CV_Final/
 ├── Dataset/                    # Train/val/test images, labels, and data.yaml
-├── src/                        # Clean modular Python scripts (run from root)
+├── new_test imgs/              # External unseen test images (test_imgs/: 42 images)
+├── src/                        # Clean modular OOP Python package (run from root)
+│   ├── __init__.py
+│   ├── config.py               # Centralized ProjectConfig dataclass
+│   ├── logger.py               # Timestamped structured logger
+│   ├── utils.py                # Shared IoU, YAML & YOLO box helpers
 │   ├── split_dataset.py
 │   ├── dataset_analysis.py
 │   ├── train_baseline.py
 │   ├── train_experiment.py
+│   ├── train_yolov8s.py
 │   ├── evaluate.py
 │   ├── inference.py
-│   └── error_analysis.py
+│   ├── error_analysis.py
+│   ├── clean_diagnostic.py
+│   ├── export_onnx.py
+│   └── app.py                  # Streamlit web UI
+├── tests/
+│   └── test_utils.py           # Automated unit tests (6/6 passed)
 ├── models/
-│   ├── baseline/               # best.pt, last.pt
-│   └── improved/               # Reserved for controlled experiment weights
+│   ├── baseline/               # best.pt, last.pt, best.onnx
+│   └── improved/               # exp_imgsz800 weights (best.pt, last.pt)
 ├── results/
-│   ├── metrics/                # test_metrics.csv, test_metrics.json
+│   ├── metrics/                # test_metrics.csv, exp_imgsz800, onnx_latency_benchmark.json
 │   ├── confusion_matrix/       # confusion_matrix*.svg, confusion_matrix_counts.json
 │   ├── plots/                  # Training curves & results.csv
-│   ├── error_analysis/         # worst_10_report.json
+│   ├── error_analysis/         # worst_10_report.json, clean_diagnostic.json
 │   ├── annotated_failures/     # 10 worst annotated failure images
 │   ├── gt_samples/             # 20 ground-truth verification images
 │   ├── inference/              # predictions_test.csv & visualizations/
@@ -209,4 +220,3 @@ Standalone OOP inference script: [src/inference.py](src/inference.py) (`image_na
 - **Higher-capacity run (`src/train_yolov8s.py`):** `yolov8s.pt` (50 epochs, `imgsz=640`, CPU) is currently training locally; test metrics will be added once finished.
 - **Clean-clone note:** Update `path:` inside `Dataset/data.yaml` to match your local clone path.
 
-*Note on AI assistance:* Scripts, evaluation tables, error analysis, and documentation were drafted with AI assistant support and verified against actual training/evaluation outputs.
