@@ -1,0 +1,24 @@
+{
+  "experiment": "exp_imgsz800",
+  "changed_variable": "imgsz",
+  "baseline_value": 640,
+  "experiment_value": 800,
+  "motivation": "Baseline error analysis showed small/distant objects had the highest miss rates (truck 71.1%, machinery 60.0%, crane 53.5%, excavator 52.9%). Increasing imgsz from 640 to 800 preserves finer spatial detail while keeping all other settings fixed.",
+  "hyperparameters": {
+    "model": "yolov8n.pt",
+    "data": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\data.yaml",
+    "epochs": 25,
+    "imgsz": 800,
+    "batch": 8,
+    "device": "cpu",
+    "workers": 2,
+    "seed": 42,
+    "patience": 10,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "pretrained": true,
+    "project": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect",
+    "name": "exp_imgsz800",
+    "exist_ok": true
+  }
+}
