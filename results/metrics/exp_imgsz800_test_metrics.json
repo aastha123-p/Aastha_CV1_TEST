@@ -1,0 +1,92 @@
+{
+  "overall": {
+    "split": "test",
+    "weights": "models\\improved\\best.pt",
+    "precision": 0.5446,
+    "recall": 0.4547,
+    "mAP50": 0.4495,
+    "mAP50_95": 0.2276
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "precision": 0.6609,
+      "recall": 0.5873,
+      "mAP50": 0.5683,
+      "mAP50_95": 0.3238
+    },
+    {
+      "class_id": 1,
+      "class_name": "hardhat",
+      "precision": 0.6861,
+      "recall": 0.7604,
+      "mAP50": 0.7076,
+      "mAP50_95": 0.3393
+    },
+    {
+      "class_id": 2,
+      "class_name": "no_hardhat",
+      "precision": 0.1907,
+      "recall": 0.3333,
+      "mAP50": 0.1228,
+      "mAP50_95": 0.0271
+    },
+    {
+      "class_id": 3,
+      "class_name": "safety_vest",
+      "precision": 0.4379,
+      "recall": 0.6667,
+      "mAP50": 0.5368,
+      "mAP50_95": 0.2578
+    },
+    {
+      "class_id": 4,
+      "class_name": "no_safety_vest",
+      "precision": 0.593,
+      "recall": 0.4545,
+      "mAP50": 0.54,
+      "mAP50_95": 0.2405
+    },
+    {
+      "class_id": 5,
+      "class_name": "machinery",
+      "precision": 0.3439,
+      "recall": 0.2106,
+      "mAP50": 0.2195,
+      "mAP50_95": 0.1022
+    },
+    {
+      "class_id": 6,
+      "class_name": "crane",
+      "precision": 0.6441,
+      "recall": 0.4884,
+      "mAP50": 0.5233,
+      "mAP50_95": 0.2959
+    },
+    {
+      "class_id": 7,
+      "class_name": "excavator",
+      "precision": 0.7117,
+      "recall": 0.3633,
+      "mAP50": 0.4258,
+      "mAP50_95": 0.254
+    },
+    {
+      "class_id": 8,
+      "class_name": "truck",
+      "precision": 0.4016,
+      "recall": 0.159,
+      "mAP50": 0.2007,
+      "mAP50_95": 0.0986
+    },
+    {
+      "class_id": 9,
+      "class_name": "safety_cone",
+      "precision": 0.7765,
+      "recall": 0.5238,
+      "mAP50": 0.6503,
+      "mAP50_95": 0.3369
+    }
+  ]
+}

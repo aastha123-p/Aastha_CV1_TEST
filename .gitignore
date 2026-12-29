@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.cache
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log

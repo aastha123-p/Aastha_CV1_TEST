@@ -1,0 +1,3656 @@
+[
+  {
+    "image_name": "site_image_321.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_321.jpg",
+    "img_size": [
+      640,
+      640
+    ],
+    "num_gt": 36,
+    "num_pred": 15,
+    "tp_count": 12,
+    "fn_count": 23,
+    "fp_count": 2,
+    "confusion_count": 1,
+    "error_score": 26.5,
+    "fn": [
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          493.4,
+          219.9,
+          536.0,
+          261.6
+        ],
+        "area_ratio": 0.00434
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          480.9,
+          188.8,
+          506.7,
+          214.6
+        ],
+        "area_ratio": 0.00162
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          405.5,
+          208.3,
+          434.8,
+          230.5
+        ],
+        "area_ratio": 0.00159
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          394.8,
+          172.8,
+          425.0,
+          195.9
+        ],
+        "area_ratio": 0.0017
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          103.2,
+          130.4,
+          115.4,
+          138.4
+        ],
+        "area_ratio": 0.00024
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          68.1,
+          123.7,
+          81.5,
+          132.6
+        ],
+        "area_ratio": 0.00029
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          200.8,
+          120.5,
+          211.4,
+          128.1
+        ],
+        "area_ratio": 0.0002
+      },
+      {
+        "gt_cls": "hardhat",
+        "xyxy": [
+          218.1,
+          119.2,
+          227.4,
+          127.8
+        ],
+        "area_ratio": 0.0002
+      },
+      {
+        "gt_cls": "no_hardhat",
+        "xyxy": [
+          35.9,
+          214.7,
+          63.4,
+          237.6
+        ],
+        "area_ratio": 0.00154
+      },
+      {
+        "gt_cls": "no_hardhat",
+        "xyxy": [
+          54.8,
+          179.5,
+          78.6,
+          202.1
+        ],
+        "area_ratio": 0.00131
+      },
+      {
+        "gt_cls": "safety_vest",
+        "xyxy": [
+          447.4,
+          245.8,
+          543.6,
+          368.5
+        ],
+        "area_ratio": 0.02881
+      },
+      {
+        "gt_cls": "safety_vest",
+        "xyxy": [
+          324.0,
+          132.4,
+          346.6,
+          162.3
+        ],
+        "area_ratio": 0.00164
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          46.1,
+          178.2,
+          97.9,
+          311.5
+        ],
+        "area_ratio": 0.01684
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          99.8,
+          146.2,
+          136.2,
+          214.6
+        ],
+        "area_ratio": 0.00608
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          10.2,
+          118.7,
+          43.9,
+          210.1
+        ],
+        "area_ratio": 0.00753
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          38.6,
+          123.1,
+          71.4,
+          196.8
+        ],
+        "area_ratio": 0.00591
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          66.1,
+          119.5,
+          93.6,
+          191.5
+        ],
+        "area_ratio": 0.00483
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          94.5,
+          126.7,
+          122.0,
+          187.0
+        ],
+        "area_ratio": 0.00406
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          128.3,
+          127.6,
+          154.9,
+          187.0
+        ],
+        "area_ratio": 0.00387
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          162.9,
+          123.1,
+          189.5,
+          180.8
+        ],
+        "area_ratio": 0.00375
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          197.5,
+          118.7,
+          219.7,
+          187.0
+        ],
+        "area_ratio": 0.00371
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          211.7,
+          113.3,
+          247.2,
+          187.0
+        ],
+        "area_ratio": 0.00639
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          257.0,
+          116.0,
+          285.4,
+          193.3
+        ],
+        "area_ratio": 0.00536
+      }
+    ],
+    "fp": [
+      {
+        "pred_cls": "no_safety_vest",
+        "conf": 0.3178,
+        "xyxy": [
+          450.3,
+          190.0,
+          486.4,
+          280.7
+        ],
+        "area_ratio": 0.00799
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.2883,
+        "xyxy": [
+          382.3,
+          170.6,
+          433.2,
+          256.3
+        ],
+        "area_ratio": 0.01065
+      }
+    ],
+    "class_confusions": [
+      {
+        "gt_cls": "person",
+        "pred_cls": "no_safety_vest",
+        "conf": 0.5163,
+        "iou": 0.568,
+        "xyxy": [
+          378.2,
+          237.2,
+          443.9,
+          328.3
+        ]
+      }
+    ],
+    "gt_boxes": [
+      {
+        "cls_id": 1,
+        "xyxy": [
+          163.1,
+          384.2,
+          247.4,
+          448.1
+        ],
+        "area_ratio": 0.01316,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          383.3,
+          299.8,
+          455.2,
+          375.3
+        ],
+        "area_ratio": 0.01325,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          429.4,
+          344.2,
+          517.3,
+          397.5
+        ],
+        "area_ratio": 0.01143,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          493.4,
+          219.9,
+          536.0,
+          261.6
+        ],
+        "area_ratio": 0.00434,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          480.9,
+          188.8,
+          506.7,
+          214.6
+        ],
+        "area_ratio": 0.00162,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          405.5,
+          208.3,
+          434.8,
+          230.5
+        ],
+        "area_ratio": 0.00159,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          394.8,
+          172.8,
+          425.0,
+          195.9
+        ],
+        "area_ratio": 0.0017,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          103.2,
+          130.4,
+          115.4,
+          138.4
+        ],
+        "area_ratio": 0.00024,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          68.1,
+          123.7,
+          81.5,
+          132.6
+        ],
+        "area_ratio": 0.00029,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          200.8,
+          120.5,
+          211.4,
+          128.1
+        ],
+        "area_ratio": 0.0002,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          218.1,
+          119.2,
+          227.4,
+          127.8
+        ],
+        "area_ratio": 0.0002,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 2,
+        "xyxy": [
+          35.9,
+          214.7,
+          63.4,
+          237.6
+        ],
+        "area_ratio": 0.00154,
+        "cls_name": "no_hardhat"
+      },
+      {
+        "cls_id": 2,
+        "xyxy": [
+          54.8,
+          179.5,
+          78.6,
+          202.1
+        ],
+        "area_ratio": 0.00131,
+        "cls_name": "no_hardhat"
+      },
+      {
+        "cls_id": 2,
+        "xyxy": [
+          448.1,
+          162.3,
+          481.2,
+          182.2
+        ],
+        "area_ratio": 0.00161,
+        "cls_name": "no_hardhat"
+      },
+      {
+        "cls_id": 3,
+        "xyxy": [
+          155.6,
+          454.8,
+          297.5,
+          523.7
+        ],
+        "area_ratio": 0.0239,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 3,
+        "xyxy": [
+          447.4,
+          245.8,
+          543.6,
+          368.5
+        ],
+        "area_ratio": 0.02881,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 3,
+        "xyxy": [
+          324.0,
+          132.4,
+          346.6,
+          162.3
+        ],
+        "area_ratio": 0.00164,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 3,
+        "xyxy": [
+          363.2,
+          127.8,
+          389.0,
+          159.0
+        ],
+        "area_ratio": 0.00197,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          26.2,
+          210.0,
+          85.3,
+          406.3
+        ],
+        "area_ratio": 0.02829,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          46.1,
+          178.2,
+          97.9,
+          311.5
+        ],
+        "area_ratio": 0.01684,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          148.3,
+          379.1,
+          291.5,
+          524.4
+        ],
+        "area_ratio": 0.0508,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          452.7,
+          224.0,
+          554.8,
+          376.5
+        ],
+        "area_ratio": 0.03804,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          382.2,
+          208.3,
+          448.8,
+          351.3
+        ],
+        "area_ratio": 0.02324,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          99.8,
+          146.2,
+          136.2,
+          214.6
+        ],
+        "area_ratio": 0.00608,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          10.2,
+          118.7,
+          43.9,
+          210.1
+        ],
+        "area_ratio": 0.00753,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          38.6,
+          123.1,
+          71.4,
+          196.8
+        ],
+        "area_ratio": 0.00591,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          66.1,
+          119.5,
+          93.6,
+          191.5
+        ],
+        "area_ratio": 0.00483,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          94.5,
+          126.7,
+          122.0,
+          187.0
+        ],
+        "area_ratio": 0.00406,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          128.3,
+          127.6,
+          154.9,
+          187.0
+        ],
+        "area_ratio": 0.00387,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          162.9,
+          123.1,
+          189.5,
+          180.8
+        ],
+        "area_ratio": 0.00375,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          197.5,
+          118.7,
+          219.7,
+          187.0
+        ],
+        "area_ratio": 0.00371,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          211.7,
+          113.3,
+          247.2,
+          187.0
+        ],
+        "area_ratio": 0.00639,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          257.0,
+          116.0,
+          285.4,
+          193.3
+        ],
+        "area_ratio": 0.00536,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          319.1,
+          115.1,
+          345.8,
+          198.6
+        ],
+        "area_ratio": 0.00543,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          359.1,
+          119.6,
+          391.1,
+          195.0
+        ],
+        "area_ratio": 0.00589,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          392.0,
+          117.8,
+          422.1,
+          182.6
+        ],
+        "area_ratio": 0.00478,
+        "cls_name": "person"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.8787,
+        "xyxy": [
+          390.6,
+          302.5,
+          449.0,
+          374.7
+        ],
+        "area_ratio": 0.01029
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.7232,
+        "xyxy": [
+          161.6,
+          378.5,
+          245.2,
+          439.9
+        ],
+        "area_ratio": 0.01253
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.6884,
+        "xyxy": [
+          430.9,
+          345.2,
+          506.5,
+          397.7
+        ],
+        "area_ratio": 0.00969
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.5487,
+        "xyxy": [
+          149.4,
+          452.5,
+          291.4,
+          531.0
+        ],
+        "area_ratio": 0.02721
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5286,
+        "xyxy": [
+          450.1,
+          203.4,
+          544.1,
+          382.7
+        ],
+        "area_ratio": 0.04115
+      },
+      {
+        "cls_id": 4,
+        "cls_name": "no_safety_vest",
+        "conf": 0.5163,
+        "xyxy": [
+          378.2,
+          237.2,
+          443.9,
+          328.3
+        ],
+        "area_ratio": 0.01461
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5033,
+        "xyxy": [
+          354.8,
+          112.6,
+          388.6,
+          188.7
+        ],
+        "area_ratio": 0.00628
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.4652,
+        "xyxy": [
+          364.8,
+          126.6,
+          385.1,
+          157.0
+        ],
+        "area_ratio": 0.00151
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3517,
+        "xyxy": [
+          389.4,
+          114.8,
+          418.1,
+          180.8
+        ],
+        "area_ratio": 0.00462
+      },
+      {
+        "cls_id": 4,
+        "cls_name": "no_safety_vest",
+        "conf": 0.3178,
+        "xyxy": [
+          450.3,
+          190.0,
+          486.4,
+          280.7
+        ],
+        "area_ratio": 0.00799
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3128,
+        "xyxy": [
+          315.2,
+          113.0,
+          354.8,
+          191.0
+        ],
+        "area_ratio": 0.00754
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3049,
+        "xyxy": [
+          148.7,
+          375.7,
+          294.6,
+          532.0
+        ],
+        "area_ratio": 0.05567
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.2883,
+        "xyxy": [
+          382.3,
+          170.6,
+          433.2,
+          256.3
+        ],
+        "area_ratio": 0.01065
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.2667,
+        "xyxy": [
+          25.1,
+          211.5,
+          77.2,
+          410.0
+        ],
+        "area_ratio": 0.02525
+      },
+      {
+        "cls_id": 2,
+        "cls_name": "no_hardhat",
+        "conf": 0.251,
+        "xyxy": [
+          452.5,
+          158.0,
+          481.1,
+          193.8
+        ],
+        "area_ratio": 0.0025
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\01_site_image_321_err.jpg"
+  },
+  {
+    "image_name": "site_image_154.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_154.jpg",
+    "img_size": [
+      640,
+      640
+    ],
+    "num_gt": 0,
+    "num_pred": 19,
+    "tp_count": 0,
+    "fn_count": 0,
+    "fp_count": 19,
+    "confusion_count": 0,
+    "error_score": 19.0,
+    "fn": [],
+    "fp": [
+      {
+        "pred_cls": "person",
+        "conf": 0.6192,
+        "xyxy": [
+          393.8,
+          221.6,
+          438.8,
+          424.2
+        ],
+        "area_ratio": 0.02226
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.6071,
+        "xyxy": [
+          56.8,
+          194.8,
+          137.8,
+          443.6
+        ],
+        "area_ratio": 0.0492
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.5965,
+        "xyxy": [
+          317.3,
+          217.9,
+          342.3,
+          241.8
+        ],
+        "area_ratio": 0.00146
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.5962,
+        "xyxy": [
+          168.9,
+          140.7,
+          225.7,
+          192.0
+        ],
+        "area_ratio": 0.00711
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.5957,
+        "xyxy": [
+          83.6,
+          199.6,
+          124.6,
+          235.7
+        ],
+        "area_ratio": 0.00361
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.5864,
+        "xyxy": [
+          109.2,
+          142.5,
+          229.9,
+          639.7
+        ],
+        "area_ratio": 0.14651
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.5785,
+        "xyxy": [
+          221.2,
+          155.5,
+          321.6,
+          638.8
+        ],
+        "area_ratio": 0.11847
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.5146,
+        "xyxy": [
+          228.5,
+          252.8,
+          311.7,
+          378.7
+        ],
+        "area_ratio": 0.02557
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.5062,
+        "xyxy": [
+          243.0,
+          157.2,
+          291.7,
+          206.0
+        ],
+        "area_ratio": 0.0058
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.4899,
+        "xyxy": [
+          430.3,
+          225.2,
+          472.2,
+          417.1
+        ],
+        "area_ratio": 0.01963
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.4869,
+        "xyxy": [
+          401.7,
+          220.1,
+          425.9,
+          244.3
+        ],
+        "area_ratio": 0.00143
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.4762,
+        "xyxy": [
+          116.9,
+          232.8,
+          226.1,
+          436.4
+        ],
+        "area_ratio": 0.05428
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.4752,
+        "xyxy": [
+          321.5,
+          247.1,
+          351.4,
+          343.6
+        ],
+        "area_ratio": 0.00704
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.4608,
+        "xyxy": [
+          308.7,
+          214.4,
+          357.4,
+          430.4
+        ],
+        "area_ratio": 0.02568
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.3918,
+        "xyxy": [
+          440.0,
+          253.9,
+          467.2,
+          316.9
+        ],
+        "area_ratio": 0.00418
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.3163,
+        "xyxy": [
+          400.8,
+          251.7,
+          432.5,
+          317.6
+        ],
+        "area_ratio": 0.0051
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.2852,
+        "xyxy": [
+          435.6,
+          227.4,
+          455.4,
+          253.7
+        ],
+        "area_ratio": 0.00127
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.2736,
+        "xyxy": [
+          68.5,
+          236.9,
+          105.8,
+          321.1
+        ],
+        "area_ratio": 0.00767
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.2727,
+        "xyxy": [
+          296.4,
+          243.8,
+          351.3,
+          353.3
+        ],
+        "area_ratio": 0.01468
+      }
+    ],
+    "class_confusions": [],
+    "gt_boxes": [],
+    "pred_boxes": [
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.6192,
+        "xyxy": [
+          393.8,
+          221.6,
+          438.8,
+          424.2
+        ],
+        "area_ratio": 0.02226
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.6071,
+        "xyxy": [
+          56.8,
+          194.8,
+          137.8,
+          443.6
+        ],
+        "area_ratio": 0.0492
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.5965,
+        "xyxy": [
+          317.3,
+          217.9,
+          342.3,
+          241.8
+        ],
+        "area_ratio": 0.00146
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.5962,
+        "xyxy": [
+          168.9,
+          140.7,
+          225.7,
+          192.0
+        ],
+        "area_ratio": 0.00711
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.5957,
+        "xyxy": [
+          83.6,
+          199.6,
+          124.6,
+          235.7
+        ],
+        "area_ratio": 0.00361
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5864,
+        "xyxy": [
+          109.2,
+          142.5,
+          229.9,
+          639.7
+        ],
+        "area_ratio": 0.14651
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5785,
+        "xyxy": [
+          221.2,
+          155.5,
+          321.6,
+          638.8
+        ],
+        "area_ratio": 0.11847
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.5146,
+        "xyxy": [
+          228.5,
+          252.8,
+          311.7,
+          378.7
+        ],
+        "area_ratio": 0.02557
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.5062,
+        "xyxy": [
+          243.0,
+          157.2,
+          291.7,
+          206.0
+        ],
+        "area_ratio": 0.0058
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.4899,
+        "xyxy": [
+          430.3,
+          225.2,
+          472.2,
+          417.1
+        ],
+        "area_ratio": 0.01963
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.4869,
+        "xyxy": [
+          401.7,
+          220.1,
+          425.9,
+          244.3
+        ],
+        "area_ratio": 0.00143
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.4762,
+        "xyxy": [
+          116.9,
+          232.8,
+          226.1,
+          436.4
+        ],
+        "area_ratio": 0.05428
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.4752,
+        "xyxy": [
+          321.5,
+          247.1,
+          351.4,
+          343.6
+        ],
+        "area_ratio": 0.00704
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.4608,
+        "xyxy": [
+          308.7,
+          214.4,
+          357.4,
+          430.4
+        ],
+        "area_ratio": 0.02568
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.3918,
+        "xyxy": [
+          440.0,
+          253.9,
+          467.2,
+          316.9
+        ],
+        "area_ratio": 0.00418
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.3163,
+        "xyxy": [
+          400.8,
+          251.7,
+          432.5,
+          317.6
+        ],
+        "area_ratio": 0.0051
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.2852,
+        "xyxy": [
+          435.6,
+          227.4,
+          455.4,
+          253.7
+        ],
+        "area_ratio": 0.00127
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.2736,
+        "xyxy": [
+          68.5,
+          236.9,
+          105.8,
+          321.1
+        ],
+        "area_ratio": 0.00767
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.2727,
+        "xyxy": [
+          296.4,
+          243.8,
+          351.3,
+          353.3
+        ],
+        "area_ratio": 0.01468
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\02_site_image_154_err.jpg"
+  },
+  {
+    "image_name": "site_image_094.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_094.jpg",
+    "img_size": [
+      780,
+      780
+    ],
+    "num_gt": 0,
+    "num_pred": 18,
+    "tp_count": 0,
+    "fn_count": 0,
+    "fp_count": 18,
+    "confusion_count": 0,
+    "error_score": 18.0,
+    "fn": [],
+    "fp": [
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.8601,
+        "xyxy": [
+          79.8,
+          148.0,
+          201.7,
+          280.7
+        ],
+        "area_ratio": 0.02659
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.8123,
+        "xyxy": [
+          26.6,
+          75.2,
+          210.2,
+          481.8
+        ],
+        "area_ratio": 0.1227
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.7828,
+        "xyxy": [
+          290.5,
+          216.3,
+          380.2,
+          342.4
+        ],
+        "area_ratio": 0.01859
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.7604,
+        "xyxy": [
+          218.4,
+          200.0,
+          283.4,
+          321.4
+        ],
+        "area_ratio": 0.01297
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.7295,
+        "xyxy": [
+          134.3,
+          83.9,
+          200.4,
+          141.8
+        ],
+        "area_ratio": 0.00629
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.7276,
+        "xyxy": [
+          278.6,
+          161.6,
+          397.2,
+          481.1
+        ],
+        "area_ratio": 0.06228
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.7206,
+        "xyxy": [
+          467.2,
+          78.6,
+          736.7,
+          511.5
+        ],
+        "area_ratio": 0.19176
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.6877,
+        "xyxy": [
+          203.0,
+          147.8,
+          287.3,
+          426.0
+        ],
+        "area_ratio": 0.03855
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.6286,
+        "xyxy": [
+          515.1,
+          140.5,
+          684.9,
+          295.9
+        ],
+        "area_ratio": 0.04337
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.6159,
+        "xyxy": [
+          404.3,
+          146.8,
+          505.1,
+          496.3
+        ],
+        "area_ratio": 0.05791
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.5838,
+        "xyxy": [
+          663.5,
+          146.3,
+          705.8,
+          177.3
+        ],
+        "area_ratio": 0.00216
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.5551,
+        "xyxy": [
+          210.7,
+          156.7,
+          263.1,
+          189.0
+        ],
+        "area_ratio": 0.00278
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.4126,
+        "xyxy": [
+          423.7,
+          153.2,
+          483.9,
+          197.6
+        ],
+        "area_ratio": 0.00439
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.3979,
+        "xyxy": [
+          657.8,
+          139.1,
+          746.3,
+          321.2
+        ],
+        "area_ratio": 0.02649
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.3745,
+        "xyxy": [
+          413.8,
+          197.3,
+          494.7,
+          334.8
+        ],
+        "area_ratio": 0.01828
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.2839,
+        "xyxy": [
+          452.7,
+          109.4,
+          514.4,
+          163.6
+        ],
+        "area_ratio": 0.0055
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.272,
+        "xyxy": [
+          546.1,
+          93.9,
+          607.4,
+          138.4
+        ],
+        "area_ratio": 0.00448
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.2611,
+        "xyxy": [
+          659.4,
+          185.3,
+          734.3,
+          289.9
+        ],
+        "area_ratio": 0.01288
+      }
+    ],
+    "class_confusions": [],
+    "gt_boxes": [],
+    "pred_boxes": [
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.8601,
+        "xyxy": [
+          79.8,
+          148.0,
+          201.7,
+          280.7
+        ],
+        "area_ratio": 0.02659
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.8123,
+        "xyxy": [
+          26.6,
+          75.2,
+          210.2,
+          481.8
+        ],
+        "area_ratio": 0.1227
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.7828,
+        "xyxy": [
+          290.5,
+          216.3,
+          380.2,
+          342.4
+        ],
+        "area_ratio": 0.01859
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.7604,
+        "xyxy": [
+          218.4,
+          200.0,
+          283.4,
+          321.4
+        ],
+        "area_ratio": 0.01297
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.7295,
+        "xyxy": [
+          134.3,
+          83.9,
+          200.4,
+          141.8
+        ],
+        "area_ratio": 0.00629
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.7276,
+        "xyxy": [
+          278.6,
+          161.6,
+          397.2,
+          481.1
+        ],
+        "area_ratio": 0.06228
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.7206,
+        "xyxy": [
+          467.2,
+          78.6,
+          736.7,
+          511.5
+        ],
+        "area_ratio": 0.19176
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.6877,
+        "xyxy": [
+          203.0,
+          147.8,
+          287.3,
+          426.0
+        ],
+        "area_ratio": 0.03855
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.6286,
+        "xyxy": [
+          515.1,
+          140.5,
+          684.9,
+          295.9
+        ],
+        "area_ratio": 0.04337
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.6159,
+        "xyxy": [
+          404.3,
+          146.8,
+          505.1,
+          496.3
+        ],
+        "area_ratio": 0.05791
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.5838,
+        "xyxy": [
+          663.5,
+          146.3,
+          705.8,
+          177.3
+        ],
+        "area_ratio": 0.00216
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.5551,
+        "xyxy": [
+          210.7,
+          156.7,
+          263.1,
+          189.0
+        ],
+        "area_ratio": 0.00278
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.4126,
+        "xyxy": [
+          423.7,
+          153.2,
+          483.9,
+          197.6
+        ],
+        "area_ratio": 0.00439
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3979,
+        "xyxy": [
+          657.8,
+          139.1,
+          746.3,
+          321.2
+        ],
+        "area_ratio": 0.02649
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.3745,
+        "xyxy": [
+          413.8,
+          197.3,
+          494.7,
+          334.8
+        ],
+        "area_ratio": 0.01828
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.2839,
+        "xyxy": [
+          452.7,
+          109.4,
+          514.4,
+          163.6
+        ],
+        "area_ratio": 0.0055
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.272,
+        "xyxy": [
+          546.1,
+          93.9,
+          607.4,
+          138.4
+        ],
+        "area_ratio": 0.00448
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.2611,
+        "xyxy": [
+          659.4,
+          185.3,
+          734.3,
+          289.9
+        ],
+        "area_ratio": 0.01288
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\03_site_image_094_err.jpg"
+  },
+  {
+    "image_name": "0000586_jpg.rf.b8c138f14cd0d9ec83fdb720fd7f8bf8.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\0000586_jpg.rf.b8c138f14cd0d9ec83fdb720fd7f8bf8.jpg",
+    "img_size": [
+      640,
+      640
+    ],
+    "num_gt": 9,
+    "num_pred": 7,
+    "tp_count": 2,
+    "fn_count": 7,
+    "fp_count": 5,
+    "confusion_count": 0,
+    "error_score": 12.0,
+    "fn": [
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          428.0,
+          468.0,
+          492.0,
+          540.0
+        ],
+        "area_ratio": 0.01125
+      },
+      {
+        "gt_cls": "excavator",
+        "xyxy": [
+          186.0,
+          468.0,
+          220.0,
+          507.0
+        ],
+        "area_ratio": 0.00324
+      },
+      {
+        "gt_cls": "excavator",
+        "xyxy": [
+          177.0,
+          377.0,
+          227.0,
+          418.0
+        ],
+        "area_ratio": 0.005
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          411.0,
+          354.0,
+          429.0,
+          384.0
+        ],
+        "area_ratio": 0.00132
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          359.0,
+          365.0,
+          383.0,
+          391.0
+        ],
+        "area_ratio": 0.00152
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          381.0,
+          360.0,
+          406.0,
+          384.0
+        ],
+        "area_ratio": 0.00146
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          98.0,
+          347.0,
+          131.0,
+          373.0
+        ],
+        "area_ratio": 0.00209
+      }
+    ],
+    "fp": [
+      {
+        "pred_cls": "truck",
+        "conf": 0.7729,
+        "xyxy": [
+          420.6,
+          374.4,
+          453.4,
+          402.2
+        ],
+        "area_ratio": 0.00223
+      },
+      {
+        "pred_cls": "truck",
+        "conf": 0.7349,
+        "xyxy": [
+          234.5,
+          371.4,
+          275.3,
+          407.9
+        ],
+        "area_ratio": 0.00364
+      },
+      {
+        "pred_cls": "crane",
+        "conf": 0.4409,
+        "xyxy": [
+          348.8,
+          78.2,
+          410.1,
+          460.2
+        ],
+        "area_ratio": 0.05717
+      },
+      {
+        "pred_cls": "crane",
+        "conf": 0.3309,
+        "xyxy": [
+          561.4,
+          359.0,
+          639.8,
+          609.2
+        ],
+        "area_ratio": 0.04789
+      },
+      {
+        "pred_cls": "crane",
+        "conf": 0.3102,
+        "xyxy": [
+          323.1,
+          353.0,
+          390.8,
+          486.8
+        ],
+        "area_ratio": 0.02211
+      }
+    ],
+    "class_confusions": [],
+    "gt_boxes": [
+      {
+        "cls_id": 5,
+        "xyxy": [
+          428.0,
+          468.0,
+          492.0,
+          540.0
+        ],
+        "area_ratio": 0.01125,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 6,
+        "xyxy": [
+          328.0,
+          77.0,
+          396.0,
+          480.0
+        ],
+        "area_ratio": 0.0669,
+        "cls_name": "crane"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          125.0,
+          445.0,
+          183.0,
+          484.0
+        ],
+        "area_ratio": 0.00552,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          186.0,
+          468.0,
+          220.0,
+          507.0
+        ],
+        "area_ratio": 0.00324,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          177.0,
+          377.0,
+          227.0,
+          418.0
+        ],
+        "area_ratio": 0.005,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          411.0,
+          354.0,
+          429.0,
+          384.0
+        ],
+        "area_ratio": 0.00132,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          359.0,
+          365.0,
+          383.0,
+          391.0
+        ],
+        "area_ratio": 0.00152,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          381.0,
+          360.0,
+          406.0,
+          384.0
+        ],
+        "area_ratio": 0.00146,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          98.0,
+          347.0,
+          131.0,
+          373.0
+        ],
+        "area_ratio": 0.00209,
+        "cls_name": "truck"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 8,
+        "cls_name": "truck",
+        "conf": 0.7729,
+        "xyxy": [
+          420.6,
+          374.4,
+          453.4,
+          402.2
+        ],
+        "area_ratio": 0.00223
+      },
+      {
+        "cls_id": 8,
+        "cls_name": "truck",
+        "conf": 0.7349,
+        "xyxy": [
+          234.5,
+          371.4,
+          275.3,
+          407.9
+        ],
+        "area_ratio": 0.00364
+      },
+      {
+        "cls_id": 8,
+        "cls_name": "truck",
+        "conf": 0.5115,
+        "xyxy": [
+          118.9,
+          438.3,
+          187.9,
+          490.3
+        ],
+        "area_ratio": 0.00876
+      },
+      {
+        "cls_id": 6,
+        "cls_name": "crane",
+        "conf": 0.4492,
+        "xyxy": [
+          324.2,
+          102.7,
+          389.3,
+          487.1
+        ],
+        "area_ratio": 0.06109
+      },
+      {
+        "cls_id": 6,
+        "cls_name": "crane",
+        "conf": 0.4409,
+        "xyxy": [
+          348.8,
+          78.2,
+          410.1,
+          460.2
+        ],
+        "area_ratio": 0.05717
+      },
+      {
+        "cls_id": 6,
+        "cls_name": "crane",
+        "conf": 0.3309,
+        "xyxy": [
+          561.4,
+          359.0,
+          639.8,
+          609.2
+        ],
+        "area_ratio": 0.04789
+      },
+      {
+        "cls_id": 6,
+        "cls_name": "crane",
+        "conf": 0.3102,
+        "xyxy": [
+          323.1,
+          353.0,
+          390.8,
+          486.8
+        ],
+        "area_ratio": 0.02211
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\04_0000586_jpg.rf.b8c138f14cd0d9ec83fdb720fd7f8bf8_err.jpg"
+  },
+  {
+    "image_name": "site_image_283.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_283.jpg",
+    "img_size": [
+      415,
+      739
+    ],
+    "num_gt": 4,
+    "num_pred": 14,
+    "tp_count": 3,
+    "fn_count": 0,
+    "fp_count": 10,
+    "confusion_count": 1,
+    "error_score": 11.5,
+    "fn": [],
+    "fp": [
+      {
+        "pred_cls": "person",
+        "conf": 0.6261,
+        "xyxy": [
+          203.9,
+          645.7,
+          234.7,
+          722.3
+        ],
+        "area_ratio": 0.00769
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.6006,
+        "xyxy": [
+          174.6,
+          661.0,
+          197.9,
+          693.2
+        ],
+        "area_ratio": 0.00245
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.5986,
+        "xyxy": [
+          240.3,
+          645.5,
+          270.2,
+          722.6
+        ],
+        "area_ratio": 0.00752
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.5867,
+        "xyxy": [
+          167.8,
+          641.3,
+          203.1,
+          729.1
+        ],
+        "area_ratio": 0.01011
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.5351,
+        "xyxy": [
+          266.4,
+          642.0,
+          289.3,
+          710.0
+        ],
+        "area_ratio": 0.00508
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.4694,
+        "xyxy": [
+          208.9,
+          663.2,
+          227.6,
+          689.7
+        ],
+        "area_ratio": 0.00162
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.4599,
+        "xyxy": [
+          176.2,
+          644.9,
+          195.5,
+          658.1
+        ],
+        "area_ratio": 0.00083
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.416,
+        "xyxy": [
+          296.3,
+          636.3,
+          327.8,
+          713.3
+        ],
+        "area_ratio": 0.00791
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.3429,
+        "xyxy": [
+          245.6,
+          661.4,
+          263.1,
+          692.2
+        ],
+        "area_ratio": 0.00176
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.2801,
+        "xyxy": [
+          300.3,
+          651.3,
+          320.8,
+          680.0
+        ],
+        "area_ratio": 0.00192
+      }
+    ],
+    "class_confusions": [
+      {
+        "gt_cls": "excavator",
+        "pred_cls": "machinery",
+        "conf": 0.4544,
+        "iou": 0.769,
+        "xyxy": [
+          120.7,
+          537.3,
+          259.1,
+          638.0
+        ]
+      }
+    ],
+    "gt_boxes": [
+      {
+        "cls_id": 7,
+        "xyxy": [
+          19.1,
+          31.9,
+          400.6,
+          437.6
+        ],
+        "area_ratio": 0.50462,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          117.2,
+          515.4,
+          261.7,
+          635.7
+        ],
+        "area_ratio": 0.05671,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          216.3,
+          532.0,
+          408.0,
+          692.2
+        ],
+        "area_ratio": 0.10015,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          8.9,
+          519.0,
+          158.0,
+          713.5
+        ],
+        "area_ratio": 0.09454,
+        "cls_name": "excavator"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 7,
+        "cls_name": "excavator",
+        "conf": 0.8623,
+        "xyxy": [
+          2.0,
+          523.2,
+          160.5,
+          724.8
+        ],
+        "area_ratio": 0.10419
+      },
+      {
+        "cls_id": 7,
+        "cls_name": "excavator",
+        "conf": 0.6597,
+        "xyxy": [
+          0.0,
+          0.0,
+          368.2,
+          588.3
+        ],
+        "area_ratio": 0.7063
+      },
+      {
+        "cls_id": 7,
+        "cls_name": "excavator",
+        "conf": 0.6536,
+        "xyxy": [
+          204.6,
+          543.1,
+          413.1,
+          697.1
+        ],
+        "area_ratio": 0.1047
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.6261,
+        "xyxy": [
+          203.9,
+          645.7,
+          234.7,
+          722.3
+        ],
+        "area_ratio": 0.00769
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.6006,
+        "xyxy": [
+          174.6,
+          661.0,
+          197.9,
+          693.2
+        ],
+        "area_ratio": 0.00245
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5986,
+        "xyxy": [
+          240.3,
+          645.5,
+          270.2,
+          722.6
+        ],
+        "area_ratio": 0.00752
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5867,
+        "xyxy": [
+          167.8,
+          641.3,
+          203.1,
+          729.1
+        ],
+        "area_ratio": 0.01011
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5351,
+        "xyxy": [
+          266.4,
+          642.0,
+          289.3,
+          710.0
+        ],
+        "area_ratio": 0.00508
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.4694,
+        "xyxy": [
+          208.9,
+          663.2,
+          227.6,
+          689.7
+        ],
+        "area_ratio": 0.00162
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.4599,
+        "xyxy": [
+          176.2,
+          644.9,
+          195.5,
+          658.1
+        ],
+        "area_ratio": 0.00083
+      },
+      {
+        "cls_id": 5,
+        "cls_name": "machinery",
+        "conf": 0.4544,
+        "xyxy": [
+          120.7,
+          537.3,
+          259.1,
+          638.0
+        ],
+        "area_ratio": 0.04544
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.416,
+        "xyxy": [
+          296.3,
+          636.3,
+          327.8,
+          713.3
+        ],
+        "area_ratio": 0.00791
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.3429,
+        "xyxy": [
+          245.6,
+          661.4,
+          263.1,
+          692.2
+        ],
+        "area_ratio": 0.00176
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.2801,
+        "xyxy": [
+          300.3,
+          651.3,
+          320.8,
+          680.0
+        ],
+        "area_ratio": 0.00192
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\05_site_image_283_err.jpg"
+  },
+  {
+    "image_name": "site_image_190.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_190.jpg",
+    "img_size": [
+      900,
+      1600
+    ],
+    "num_gt": 11,
+    "num_pred": 8,
+    "tp_count": 5,
+    "fn_count": 6,
+    "fp_count": 3,
+    "confusion_count": 0,
+    "error_score": 9.0,
+    "fn": [
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          804.1,
+          676.0,
+          869.1,
+          838.4
+        ],
+        "area_ratio": 0.00733
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          544.3,
+          1276.9,
+          667.2,
+          1392.9
+        ],
+        "area_ratio": 0.0099
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          692.8,
+          1142.3,
+          757.7,
+          1325.6
+        ],
+        "area_ratio": 0.00827
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          555.9,
+          1388.2,
+          676.5,
+          1566.9
+        ],
+        "area_ratio": 0.01497
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          214.9,
+          905.7,
+          286.8,
+          1003.1
+        ],
+        "area_ratio": 0.00487
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          354.1,
+          1223.5,
+          474.7,
+          1413.8
+        ],
+        "area_ratio": 0.01594
+      }
+    ],
+    "fp": [
+      {
+        "pred_cls": "person",
+        "conf": 0.5198,
+        "xyxy": [
+          237.0,
+          895.3,
+          306.5,
+          1030.6
+        ],
+        "area_ratio": 0.00653
+      },
+      {
+        "pred_cls": "hardhat",
+        "conf": 0.3224,
+        "xyxy": [
+          617.7,
+          1067.6,
+          661.9,
+          1104.2
+        ],
+        "area_ratio": 0.00112
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.2948,
+        "xyxy": [
+          347.5,
+          793.7,
+          392.7,
+          846.0
+        ],
+        "area_ratio": 0.00164
+      }
+    ],
+    "class_confusions": [],
+    "gt_boxes": [
+      {
+        "cls_id": 0,
+        "xyxy": [
+          804.1,
+          676.0,
+          869.1,
+          838.4
+        ],
+        "area_ratio": 0.00733,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          544.3,
+          1276.9,
+          667.2,
+          1392.9
+        ],
+        "area_ratio": 0.0099,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          611.5,
+          1070.4,
+          674.2,
+          1188.7
+        ],
+        "area_ratio": 0.00515,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          692.8,
+          1142.3,
+          757.7,
+          1325.6
+        ],
+        "area_ratio": 0.00827,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          555.9,
+          1388.2,
+          676.5,
+          1566.9
+        ],
+        "area_ratio": 0.01497,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          539.6,
+          1056.5,
+          593.0,
+          1167.8
+        ],
+        "area_ratio": 0.00413,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          189.3,
+          580.9,
+          265.9,
+          710.8
+        ],
+        "area_ratio": 0.00691,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          328.5,
+          768.8,
+          414.4,
+          912.7
+        ],
+        "area_ratio": 0.00857,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          214.9,
+          905.7,
+          286.8,
+          1003.1
+        ],
+        "area_ratio": 0.00487,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          384.2,
+          931.2,
+          444.5,
+          1061.1
+        ],
+        "area_ratio": 0.00544,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          354.1,
+          1223.5,
+          474.7,
+          1413.8
+        ],
+        "area_ratio": 0.01594,
+        "cls_name": "person"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5593,
+        "xyxy": [
+          380.9,
+          918.9,
+          455.6,
+          1078.3
+        ],
+        "area_ratio": 0.00827
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.538,
+        "xyxy": [
+          332.5,
+          758.8,
+          405.2,
+          921.0
+        ],
+        "area_ratio": 0.00819
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.5198,
+        "xyxy": [
+          237.0,
+          895.3,
+          306.5,
+          1030.6
+        ],
+        "area_ratio": 0.00653
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3674,
+        "xyxy": [
+          171.0,
+          605.5,
+          257.8,
+          736.8
+        ],
+        "area_ratio": 0.00791
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.3224,
+        "xyxy": [
+          617.7,
+          1067.6,
+          661.9,
+          1104.2
+        ],
+        "area_ratio": 0.00112
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3045,
+        "xyxy": [
+          545.4,
+          1051.7,
+          605.2,
+          1197.5
+        ],
+        "area_ratio": 0.00605
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.2948,
+        "xyxy": [
+          347.5,
+          793.7,
+          392.7,
+          846.0
+        ],
+        "area_ratio": 0.00164
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.2656,
+        "xyxy": [
+          603.1,
+          1059.4,
+          684.5,
+          1203.5
+        ],
+        "area_ratio": 0.00815
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\06_site_image_190_err.jpg"
+  },
+  {
+    "image_name": "site_image_316.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_316.jpg",
+    "img_size": [
+      640,
+      640
+    ],
+    "num_gt": 8,
+    "num_pred": 7,
+    "tp_count": 3,
+    "fn_count": 4,
+    "fp_count": 3,
+    "confusion_count": 1,
+    "error_score": 8.5,
+    "fn": [
+      {
+        "gt_cls": "safety_vest",
+        "xyxy": [
+          483.0,
+          212.6,
+          592.5,
+          463.1
+        ],
+        "area_ratio": 0.06696
+      },
+      {
+        "gt_cls": "safety_vest",
+        "xyxy": [
+          371.8,
+          265.3,
+          498.5,
+          471.1
+        ],
+        "area_ratio": 0.06366
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          450.3,
+          143.2,
+          584.4,
+          514.7
+        ],
+        "area_ratio": 0.12165
+      },
+      {
+        "gt_cls": "person",
+        "xyxy": [
+          523.1,
+          139.8,
+          629.7,
+          498.6
+        ],
+        "area_ratio": 0.09341
+      }
+    ],
+    "fp": [
+      {
+        "pred_cls": "person",
+        "conf": 0.658,
+        "xyxy": [
+          360.0,
+          125.7,
+          616.6,
+          515.4
+        ],
+        "area_ratio": 0.24413
+      },
+      {
+        "pred_cls": "safety_vest",
+        "conf": 0.4496,
+        "xyxy": [
+          378.3,
+          211.0,
+          608.8,
+          469.2
+        ],
+        "area_ratio": 0.1453
+      },
+      {
+        "pred_cls": "person",
+        "conf": 0.3216,
+        "xyxy": [
+          287.5,
+          239.0,
+          397.5,
+          513.2
+        ],
+        "area_ratio": 0.07364
+      }
+    ],
+    "class_confusions": [
+      {
+        "gt_cls": "person",
+        "pred_cls": "safety_vest",
+        "conf": 0.3578,
+        "iou": 0.541,
+        "xyxy": [
+          305.1,
+          264.0,
+          562.3,
+          451.5
+        ]
+      }
+    ],
+    "gt_boxes": [
+      {
+        "cls_id": 3,
+        "xyxy": [
+          579.3,
+          228.6,
+          622.3,
+          421.8
+        ],
+        "area_ratio": 0.02028,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 3,
+        "xyxy": [
+          483.0,
+          212.6,
+          592.5,
+          463.1
+        ],
+        "area_ratio": 0.06696,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 3,
+        "xyxy": [
+          371.8,
+          265.3,
+          498.5,
+          471.1
+        ],
+        "area_ratio": 0.06366,
+        "cls_name": "safety_vest"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          319.0,
+          252.7,
+          387.2,
+          335.3
+        ],
+        "area_ratio": 0.01375,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 1,
+        "xyxy": [
+          442.8,
+          141.5,
+          538.6,
+          190.8
+        ],
+        "area_ratio": 0.01152,
+        "cls_name": "hardhat"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          284.6,
+          253.9,
+          502.5,
+          516.4
+        ],
+        "area_ratio": 0.13965,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          450.3,
+          143.2,
+          584.4,
+          514.7
+        ],
+        "area_ratio": 0.12165,
+        "cls_name": "person"
+      },
+      {
+        "cls_id": 0,
+        "xyxy": [
+          523.1,
+          139.8,
+          629.7,
+          498.6
+        ],
+        "area_ratio": 0.09341,
+        "cls_name": "person"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.658,
+        "xyxy": [
+          360.0,
+          125.7,
+          616.6,
+          515.4
+        ],
+        "area_ratio": 0.24413
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.6238,
+        "xyxy": [
+          445.9,
+          121.1,
+          533.7,
+          188.8
+        ],
+        "area_ratio": 0.01451
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.4496,
+        "xyxy": [
+          378.3,
+          211.0,
+          608.8,
+          469.2
+        ],
+        "area_ratio": 0.1453
+      },
+      {
+        "cls_id": 1,
+        "cls_name": "hardhat",
+        "conf": 0.4244,
+        "xyxy": [
+          302.9,
+          243.3,
+          383.9,
+          315.3
+        ],
+        "area_ratio": 0.01424
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.3578,
+        "xyxy": [
+          305.1,
+          264.0,
+          562.3,
+          451.5
+        ],
+        "area_ratio": 0.11774
+      },
+      {
+        "cls_id": 0,
+        "cls_name": "person",
+        "conf": 0.3216,
+        "xyxy": [
+          287.5,
+          239.0,
+          397.5,
+          513.2
+        ],
+        "area_ratio": 0.07364
+      },
+      {
+        "cls_id": 3,
+        "cls_name": "safety_vest",
+        "conf": 0.2824,
+        "xyxy": [
+          564.1,
+          213.0,
+          621.7,
+          479.9
+        ],
+        "area_ratio": 0.03753
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\07_site_image_316_err.jpg"
+  },
+  {
+    "image_name": "0005666_jpg.rf.db39a54d697f85988c41cf5b5b027574.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\0005666_jpg.rf.db39a54d697f85988c41cf5b5b027574.jpg",
+    "img_size": [
+      640,
+      640
+    ],
+    "num_gt": 7,
+    "num_pred": 0,
+    "tp_count": 0,
+    "fn_count": 7,
+    "fp_count": 0,
+    "confusion_count": 0,
+    "error_score": 7.0,
+    "fn": [
+      {
+        "gt_cls": "crane",
+        "xyxy": [
+          606.0,
+          0.0,
+          639.0,
+          384.0
+        ],
+        "area_ratio": 0.03094
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          294.0,
+          103.0,
+          356.0,
+          134.0
+        ],
+        "area_ratio": 0.00469
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          473.0,
+          99.0,
+          516.0,
+          124.0
+        ],
+        "area_ratio": 0.00262
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          421.0,
+          99.0,
+          470.0,
+          125.0
+        ],
+        "area_ratio": 0.00311
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          373.0,
+          105.0,
+          415.0,
+          127.0
+        ],
+        "area_ratio": 0.00226
+      },
+      {
+        "gt_cls": "excavator",
+        "xyxy": [
+          220.0,
+          149.0,
+          280.0,
+          198.0
+        ],
+        "area_ratio": 0.00718
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          -0.0,
+          96.0,
+          434.0,
+          273.0
+        ],
+        "area_ratio": 0.18754
+      }
+    ],
+    "fp": [],
+    "class_confusions": [],
+    "gt_boxes": [
+      {
+        "cls_id": 6,
+        "xyxy": [
+          606.0,
+          0.0,
+          639.0,
+          384.0
+        ],
+        "area_ratio": 0.03094,
+        "cls_name": "crane"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          294.0,
+          103.0,
+          356.0,
+          134.0
+        ],
+        "area_ratio": 0.00469,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          473.0,
+          99.0,
+          516.0,
+          124.0
+        ],
+        "area_ratio": 0.00262,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          421.0,
+          99.0,
+          470.0,
+          125.0
+        ],
+        "area_ratio": 0.00311,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          373.0,
+          105.0,
+          415.0,
+          127.0
+        ],
+        "area_ratio": 0.00226,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          220.0,
+          149.0,
+          280.0,
+          198.0
+        ],
+        "area_ratio": 0.00718,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          -0.0,
+          96.0,
+          434.0,
+          273.0
+        ],
+        "area_ratio": 0.18754,
+        "cls_name": "truck"
+      }
+    ],
+    "pred_boxes": [],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\08_0005666_jpg.rf.db39a54d697f85988c41cf5b5b027574_err.jpg"
+  },
+  {
+    "image_name": "site_image_290.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_290.jpg",
+    "img_size": [
+      335,
+      597
+    ],
+    "num_gt": 8,
+    "num_pred": 3,
+    "tp_count": 2,
+    "fn_count": 6,
+    "fp_count": 1,
+    "confusion_count": 0,
+    "error_score": 7.0,
+    "fn": [
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          26.5,
+          313.1,
+          156.4,
+          397.1
+        ],
+        "area_ratio": 0.05451
+      },
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          189.3,
+          110.6,
+          312.2,
+          198.9
+        ],
+        "area_ratio": 0.05426
+      },
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          179.7,
+          215.3,
+          312.2,
+          282.8
+        ],
+        "area_ratio": 0.04471
+      },
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          186.7,
+          406.6,
+          319.1,
+          518.3
+        ],
+        "area_ratio": 0.07394
+      },
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          43.0,
+          411.8,
+          142.5,
+          507.0
+        ],
+        "area_ratio": 0.04739
+      },
+      {
+        "gt_cls": "crane",
+        "xyxy": [
+          197.9,
+          302.7,
+          284.5,
+          395.4
+        ],
+        "area_ratio": 0.04009
+      }
+    ],
+    "fp": [
+      {
+        "pred_cls": "machinery",
+        "conf": 0.4368,
+        "xyxy": [
+          35.8,
+          306.5,
+          149.0,
+          495.8
+        ],
+        "area_ratio": 0.10715
+      }
+    ],
+    "class_confusions": [],
+    "gt_boxes": [
+      {
+        "cls_id": 7,
+        "xyxy": [
+          21.3,
+          207.5,
+          149.4,
+          308.8
+        ],
+        "area_ratio": 0.06487,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 5,
+        "xyxy": [
+          26.5,
+          313.1,
+          156.4,
+          397.1
+        ],
+        "area_ratio": 0.05451,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 5,
+        "xyxy": [
+          189.3,
+          110.6,
+          312.2,
+          198.9
+        ],
+        "area_ratio": 0.05426,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 5,
+        "xyxy": [
+          179.7,
+          215.3,
+          312.2,
+          282.8
+        ],
+        "area_ratio": 0.04471,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 5,
+        "xyxy": [
+          186.7,
+          406.6,
+          319.1,
+          518.3
+        ],
+        "area_ratio": 0.07394,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 5,
+        "xyxy": [
+          43.0,
+          411.8,
+          142.5,
+          507.0
+        ],
+        "area_ratio": 0.04739,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          30.9,
+          114.0,
+          146.9,
+          192.0
+        ],
+        "area_ratio": 0.04519,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 6,
+        "xyxy": [
+          197.9,
+          302.7,
+          284.5,
+          395.4
+        ],
+        "area_ratio": 0.04009,
+        "cls_name": "crane"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 7,
+        "cls_name": "excavator",
+        "conf": 0.9662,
+        "xyxy": [
+          34.4,
+          204.2,
+          144.0,
+          297.8
+        ],
+        "area_ratio": 0.05129
+      },
+      {
+        "cls_id": 5,
+        "cls_name": "machinery",
+        "conf": 0.4368,
+        "xyxy": [
+          35.8,
+          306.5,
+          149.0,
+          495.8
+        ],
+        "area_ratio": 0.10715
+      },
+      {
+        "cls_id": 8,
+        "cls_name": "truck",
+        "conf": 0.2577,
+        "xyxy": [
+          34.6,
+          107.8,
+          151.6,
+          195.6
+        ],
+        "area_ratio": 0.05136
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\09_site_image_290_err.jpg"
+  },
+  {
+    "image_name": "site_image_295.jpg",
+    "image_path": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test\\site_image_295.jpg",
+    "img_size": [
+      612,
+      408
+    ],
+    "num_gt": 6,
+    "num_pred": 3,
+    "tp_count": 1,
+    "fn_count": 4,
+    "fp_count": 1,
+    "confusion_count": 1,
+    "error_score": 6.5,
+    "fn": [
+      {
+        "gt_cls": "machinery",
+        "xyxy": [
+          443.1,
+          265.2,
+          592.1,
+          333.2
+        ],
+        "area_ratio": 0.04061
+      },
+      {
+        "gt_cls": "truck",
+        "xyxy": [
+          101.7,
+          226.7,
+          314.7,
+          306.6
+        ],
+        "area_ratio": 0.06811
+      },
+      {
+        "gt_cls": "crane",
+        "xyxy": [
+          177.5,
+          57.5,
+          244.9,
+          238.6
+        ],
+        "area_ratio": 0.04889
+      },
+      {
+        "gt_cls": "crane",
+        "xyxy": [
+          62.1,
+          45.1,
+          169.2,
+          214.3
+        ],
+        "area_ratio": 0.07256
+      }
+    ],
+    "fp": [
+      {
+        "pred_cls": "crane",
+        "conf": 0.5592,
+        "xyxy": [
+          74.1,
+          52.6,
+          258.8,
+          279.9
+        ],
+        "area_ratio": 0.16813
+      }
+    ],
+    "class_confusions": [
+      {
+        "gt_cls": "machinery",
+        "pred_cls": "truck",
+        "conf": 0.6881,
+        "iou": 0.76,
+        "xyxy": [
+          288.7,
+          279.8,
+          418.2,
+          355.9
+        ]
+      }
+    ],
+    "gt_boxes": [
+      {
+        "cls_id": 5,
+        "xyxy": [
+          291.6,
+          264.0,
+          409.9,
+          355.1
+        ],
+        "area_ratio": 0.04316,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 5,
+        "xyxy": [
+          443.1,
+          265.2,
+          592.1,
+          333.2
+        ],
+        "area_ratio": 0.04061,
+        "cls_name": "machinery"
+      },
+      {
+        "cls_id": 8,
+        "xyxy": [
+          101.7,
+          226.7,
+          314.7,
+          306.6
+        ],
+        "area_ratio": 0.06811,
+        "cls_name": "truck"
+      },
+      {
+        "cls_id": 7,
+        "xyxy": [
+          278.0,
+          152.8,
+          465.5,
+          276.4
+        ],
+        "area_ratio": 0.09286,
+        "cls_name": "excavator"
+      },
+      {
+        "cls_id": 6,
+        "xyxy": [
+          177.5,
+          57.5,
+          244.9,
+          238.6
+        ],
+        "area_ratio": 0.04889,
+        "cls_name": "crane"
+      },
+      {
+        "cls_id": 6,
+        "xyxy": [
+          62.1,
+          45.1,
+          169.2,
+          214.3
+        ],
+        "area_ratio": 0.07256,
+        "cls_name": "crane"
+      }
+    ],
+    "pred_boxes": [
+      {
+        "cls_id": 8,
+        "cls_name": "truck",
+        "conf": 0.6881,
+        "xyxy": [
+          288.7,
+          279.8,
+          418.2,
+          355.9
+        ],
+        "area_ratio": 0.03947
+      },
+      {
+        "cls_id": 7,
+        "cls_name": "excavator",
+        "conf": 0.6238,
+        "xyxy": [
+          303.1,
+          141.9,
+          435.6,
+          289.3
+        ],
+        "area_ratio": 0.07822
+      },
+      {
+        "cls_id": 6,
+        "cls_name": "crane",
+        "conf": 0.5592,
+        "xyxy": [
+          74.1,
+          52.6,
+          258.8,
+          279.9
+        ],
+        "area_ratio": 0.16813
+      }
+    ],
+    "saved_vis": "C:\\Users\\IT USER\\Desktop\\CV_Final\\runs\\detect\\baseline_test_eval\\worst_10\\10_site_image_295_err.jpg"
+  }
+]

@@ -1,0 +1,233 @@
+{
+  "data_yaml": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\data.yaml",
+  "classes": {
+    "0": "person",
+    "1": "hardhat",
+    "2": "no_hardhat",
+    "3": "safety_vest",
+    "4": "no_safety_vest",
+    "5": "machinery",
+    "6": "crane",
+    "7": "excavator",
+    "8": "truck",
+    "9": "safety_cone"
+  },
+  "splits": {
+    "train": {
+      "split": "train",
+      "image_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\train",
+      "label_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\labels\\train",
+      "num_images": 527,
+      "num_instances": 2395,
+      "dimensions": {
+        "min_width": 224,
+        "max_width": 1536,
+        "avg_width": 649.4,
+        "min_height": 132,
+        "max_height": 2133,
+        "avg_height": 655.6
+      },
+      "class_distribution": {
+        "person": {
+          "count": 591,
+          "percent": 24.68
+        },
+        "hardhat": {
+          "count": 374,
+          "percent": 15.62
+        },
+        "no_hardhat": {
+          "count": 179,
+          "percent": 7.47
+        },
+        "safety_vest": {
+          "count": 286,
+          "percent": 11.94
+        },
+        "no_safety_vest": {
+          "count": 210,
+          "percent": 8.77
+        },
+        "machinery": {
+          "count": 79,
+          "percent": 3.3
+        },
+        "crane": {
+          "count": 285,
+          "percent": 11.9
+        },
+        "excavator": {
+          "count": 227,
+          "percent": 9.48
+        },
+        "truck": {
+          "count": 107,
+          "percent": 4.47
+        },
+        "safety_cone": {
+          "count": 57,
+          "percent": 2.38
+        }
+      },
+      "unreadable_images": [],
+      "missing_labels_count": 0,
+      "empty_labels_count": 15,
+      "empty_labels": [
+        "000132_jpg.rf.0eb91d6d5eb07e05a3a4108df901c945.jpg",
+        "0001418_jpg.rf.da1e79bfbbe87d9463dae87898529fea.jpg",
+        "0003442_jpg.rf.01967f78794674be8c680de50c8c6baf.jpg",
+        "0003613_jpg.rf.b4718ce93641dc5e70cc121add99bb2a.jpg",
+        "0004962_jpg.rf.e841b990d214459964aa94706ef2ca69.jpg",
+        "0005520_jpg.rf.85b15524f8073b9d25a06e6521f44d5e.jpg",
+        "0006915_jpg.rf.0ade4b11e0d7cc2c6cfc5c9a1758aa70.jpg",
+        "0007193_jpg.rf.ae5d645147a786a39a2c0b98e052bd92.jpg",
+        "site_image_113.jpg",
+        "site_image_151.jpg",
+        "site_image_153.jpg",
+        "site_image_155.jpg",
+        "site_image_156.jpg",
+        "site_image_157.jpg",
+        "site_image_158.jpg"
+      ],
+      "invalid_entries_count": 0,
+      "invalid_entries": []
+    },
+    "val": {
+      "split": "val",
+      "image_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\val",
+      "label_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\labels\\val",
+      "num_images": 154,
+      "num_instances": 752,
+      "dimensions": {
+        "min_width": 183,
+        "max_width": 1200,
+        "avg_width": 636.8,
+        "min_height": 132,
+        "max_height": 1600,
+        "avg_height": 625.3
+      },
+      "class_distribution": {
+        "person": {
+          "count": 181,
+          "percent": 24.07
+        },
+        "hardhat": {
+          "count": 116,
+          "percent": 15.43
+        },
+        "no_hardhat": {
+          "count": 44,
+          "percent": 5.85
+        },
+        "safety_vest": {
+          "count": 96,
+          "percent": 12.77
+        },
+        "no_safety_vest": {
+          "count": 53,
+          "percent": 7.05
+        },
+        "machinery": {
+          "count": 25,
+          "percent": 3.32
+        },
+        "crane": {
+          "count": 72,
+          "percent": 9.57
+        },
+        "excavator": {
+          "count": 72,
+          "percent": 9.57
+        },
+        "truck": {
+          "count": 48,
+          "percent": 6.38
+        },
+        "safety_cone": {
+          "count": 45,
+          "percent": 5.98
+        }
+      },
+      "unreadable_images": [],
+      "missing_labels_count": 0,
+      "empty_labels_count": 3,
+      "empty_labels": [
+        "0001498_jpg.rf.cc89f485dc7c4d366b0feb1c24a82497.jpg",
+        "site_image_159.jpg",
+        "site_image_165.jpg"
+      ],
+      "invalid_entries_count": 0,
+      "invalid_entries": []
+    },
+    "test": {
+      "split": "test",
+      "image_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\images\\test",
+      "label_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\Dataset\\labels\\test",
+      "num_images": 77,
+      "num_instances": 311,
+      "dimensions": {
+        "min_width": 307,
+        "max_width": 1199,
+        "avg_width": 637.0,
+        "min_height": 213,
+        "max_height": 2048,
+        "avg_height": 653.0
+      },
+      "class_distribution": {
+        "person": {
+          "count": 73,
+          "percent": 23.47
+        },
+        "hardhat": {
+          "count": 46,
+          "percent": 14.79
+        },
+        "no_hardhat": {
+          "count": 3,
+          "percent": 0.96
+        },
+        "safety_vest": {
+          "count": 27,
+          "percent": 8.68
+        },
+        "no_safety_vest": {
+          "count": 11,
+          "percent": 3.54
+        },
+        "machinery": {
+          "count": 15,
+          "percent": 4.82
+        },
+        "crane": {
+          "count": 43,
+          "percent": 13.83
+        },
+        "excavator": {
+          "count": 34,
+          "percent": 10.93
+        },
+        "truck": {
+          "count": 38,
+          "percent": 12.22
+        },
+        "safety_cone": {
+          "count": 21,
+          "percent": 6.75
+        }
+      },
+      "unreadable_images": [],
+      "missing_labels_count": 0,
+      "empty_labels_count": 4,
+      "empty_labels": [
+        "site_image_085.jpg",
+        "site_image_094.jpg",
+        "site_image_152.jpg",
+        "site_image_154.jpg"
+      ],
+      "invalid_entries_count": 0,
+      "invalid_entries": []
+    }
+  },
+  "gt_visualizations_saved": 20,
+  "gt_visualizations_dir": "C:\\Users\\IT USER\\Desktop\\CV_Final\\results\\gt_samples"
+}

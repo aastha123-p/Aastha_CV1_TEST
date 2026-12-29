@@ -1,0 +1,25 @@
+{
+  "device": "cpu",
+  "imgsz": 640,
+  "pytorch_weights": "C:\\Users\\IT USER\\Desktop\\CV_Final\\models\\baseline\\best.pt",
+  "onnx_weights": "C:\\Users\\IT USER\\Desktop\\CV_Final\\models\\baseline\\best.onnx",
+  "pytorch_size_mb": 6.19,
+  "onnx_size_mb": 12.16,
+  "pytorch": {
+    "num_images": 20,
+    "avg_ms": 480.79,
+    "median_ms": 298.95,
+    "min_ms": 77.6,
+    "max_ms": 3157.67,
+    "fps": 2.08
+  },
+  "onnx": {
+    "num_images": 20,
+    "avg_ms": 180.87,
+    "median_ms": 171.65,
+    "min_ms": 102.49,
+    "max_ms": 287.13,
+    "fps": 5.53
+  },
+  "speedup_onnx_vs_pytorch": 2.66
+}
