@@ -204,19 +204,27 @@ Standalone OOP inference script: [src/inference.py](src/inference.py) (`image_na
 
 ## 9. Current Project Status
 
-### Completed & Verified
+### Completed & Verified (All Runs)
 - **Dataset split & verification:** [src/split_dataset.py](src/split_dataset.py), [src/dataset_analysis.py](src/dataset_analysis.py) (`results/dataset_summary.json` + 20 GT visualizations in `results/gt_samples/`).
-- **Baseline model (`yolov8n.pt`, 25 epochs, `imgsz=640`, CPU):** `models/baseline/best.pt` — test `mAP@50: 0.5231`, `mAP@50-95: 0.2454`, `P: 0.5108`, `R: 0.5352`.
-- **Per-class test evaluation & confusion matrix:** `results/metrics/test_metrics.csv`, `results/confusion_matrix/`.
+- **Per-class test evaluation & confusion matrix:** `results/metrics/test_metrics.csv`, [reports/confusion_matrix_interpretation.md](reports/confusion_matrix_interpretation.md).
 - **Error analysis (10 worst predictions) & diagnostic check:** `results/error_analysis/worst_10_report.json`, `results/annotated_failures/` (3 clearly wrong/missing GT images = 47 fake FPs, plus 3 partial/questionable GT images), and `results/error_analysis/clean_diagnostic.json`.
-- **Controlled improvement experiment (`imgsz: 640 → 800`):** `models/improved/best.pt` — test `mAP@50: 0.4495` (`-0.0736`), `mAP@50-95: 0.2276` (`-0.0178`), `P: 0.5446` (`+0.0338`), `R: 0.4547` (`-0.0805`). Baseline (`imgsz=640`) retained as final model.
+- **Controlled experiment & noise judgement:** [reports/controlled_experiment_noise_judgement.md](reports/controlled_experiment_noise_judgement.md).
+- **All 3 trained models compared on the same test split (77 images / 311 instances):**
+
+| Model | Val mAP@50 | Test P | Test R | Test mAP@50 | Test mAP@50-95 | CPU Latency |
+|---|---:|---:|---:|---:|---:|---:|
+| **Baseline `yolov8n` (`640`, 25 ep)** ✅ | `0.618` | `0.5108` | **`0.5352`** | **`0.5231`** | `0.2454` | **`53.8 ms`** |
+| **Exp `yolov8n` (`800`, 25 ep)** | `0.588` | `0.5446` | `0.4547` | `0.4495` | `0.2276` | `86.9 ms` |
+| **Exp `yolov8s` (`640`, 50 ep)** | **`0.622`** | **`0.6533`** | `0.4250` | `0.4663` | **`0.2480`** | `132.0 ms` |
+
+> **Selection:** **Baseline (`models/baseline/best.pt`, `yolov8n`, `640`)** is retained as the final selected model for best test `mAP@50` (`0.5231`), best recall (`0.5352`), and fastest CPU latency. `yolov8s` achieved the highest Precision (`0.6533`, `+14.25%`) and slightly higher `mAP@50-95` (`0.2480`) and Val `mAP@50` (`0.622`), but overfitted slightly on the small 527-image train split, reducing recall (`0.4250`).
+
 - **Inference CSV outputs:** `results/inference/predictions_test.csv` (77 images, 268 detections) and `results/inference/predictions_new_test.csv` (42 images, 296 detections).
 - **ONNX export & CPU latency benchmark (Stretch):** `models/baseline/best.onnx` — **`2.66×` faster** than PyTorch on CPU (`180.87 ms` vs `480.79 ms` avg; `5.53` vs `2.08` FPS) → [results/metrics/onnx_latency_benchmark.json](results/metrics/onnx_latency_benchmark.json).
 - **Streamlit web app (Stretch):** [src/app.py](src/app.py) (`.\venv\Scripts\streamlit.exe run src\app.py`).
 - **Industry-friendly structure:** Centralized [src/config.py](src/config.py), [src/logger.py](src/logger.py), [src/utils.py](src/utils.py), [requirements-extras.txt](requirements-extras.txt), [RUN_GUIDE.md](RUN_GUIDE.md), and unit tests ([tests/test_utils.py](tests/test_utils.py) — 6/6 passed).
 - **Full 14-section report:** [reports/final_results.md](reports/final_results.md).
 
-### In Progress / Notes
-- **Higher-capacity run (`src/train_yolov8s.py`):** `yolov8s.pt` (50 epochs, `imgsz=640`, CPU) is currently training locally; test metrics will be added once finished.
+### Notes
 - **Clean-clone note:** Update `path:` inside `Dataset/data.yaml` to match your local clone path.
 
