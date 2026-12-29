@@ -243,4 +243,3 @@ Interactive UI ([src/app.py](src/app.py)) with image upload, model selector (`.p
 ```
 - **Unit tests:** `6 / 6 OK` (IoU math, `data.yaml` parsing, YOLO label conversion, inference CSV schema).
 
-*AI Assistance Disclosure: Code structure, evaluation tables, error analysis documentation, and README drafting were assisted by an AI coding assistant and verified against actual executed training/evaluation outputs.*
